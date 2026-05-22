@@ -1,5 +1,7 @@
 # 📊 Dashboard de Movimentação de Estoque
 
+![Dashboard Preview](assets/dashboard_preview.png)
+
 Projeto desenvolvido como parte do desafio da plataforma [DIO](https://www.dio.me/), com foco na organização e visualização de dados de vendas utilizando Microsoft Excel.
 
 ---
